@@ -27,7 +27,7 @@
 
 ## 紹介ページ
 
-準備中
+[ぺたボード - Think Twice](https://thinktwice.tech/apps/peta-board/)
 
 ## 要望・不具合の報告
 
